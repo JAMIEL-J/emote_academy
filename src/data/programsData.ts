@@ -38,7 +38,7 @@ export const ALL_PROGRAMS: ProgramDetail[] = [
       "Boost fluency, perfect pronunciation, expand vocabulary, and master real-world conversations with confidence.",
     overview:
       "Our Expressive English Communication program builds confidence, clarity, and natural expression—helping students feel comfortable in the classroom, social events, and future career endeavors.",
-    heroImage: "/images/ij5wowdw4jbi-strengthen-your-stage-presence-and-public-speaking-skills-to-garner-more-influence-YD0Brw5Kl1Hn68Z6.png",
+    heroImage: "/images/ij5wowdw4jbi-strengthen-your-stage-presence-and-public-speaking-skills-to-garner-more-influence-YD0Brw5Kl1Hn68Z6.webp",
     secondaryImage: "/images/commemorative-speech-podium_1021d7864b-YX4a2x5EWRcj9EXP.jpg",
     borderColor: "border-[#F23D75]",
     contentHeading: "Content of the Program",

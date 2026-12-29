@@ -172,7 +172,7 @@ export const LEADERS: LeaderItem[] = [
     name: "A Mercy",
     role: "Founder & CEO",
     quote: "Blending creativity with strategy for impactful learning.",
-    image: "/images/mercy-mxBMzgOVPOiDoJol.png",
+    image: "/images/mercy-mxBMzgOVPOiDoJol.webp",
     badgeColor: "bg-[#FFE8F0] text-[#B81D58]",
   },
   {
@@ -186,7 +186,7 @@ export const LEADERS: LeaderItem[] = [
     name: "Mangaleshwari",
     role: "Director of Content Management & Training",
     quote: "Crafting content that inspires and empowers learners.",
-    image: "/images/mangaleshwari-YNqPDGQ8aNt2vD3g.png",
+    image: "/images/mangaleshwari-YNqPDGQ8aNt2vD3g.webp",
     badgeColor: "bg-[#FFF3D6] text-[#9A5B00]",
   },
   {

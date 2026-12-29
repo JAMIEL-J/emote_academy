@@ -552,7 +552,7 @@ export default function Home() {
                     📌
                   </span>
                   <img
-                    src="/images/untitled-design-ALp7LXOjoeSyX2xV.png"
+                    src="/images/untitled-design-ALp7LXOjoeSyX2xV.webp"
                     alt="Emote Vision"
                     className="h-16 w-full rounded-lg object-cover sm:h-20"
                   />
